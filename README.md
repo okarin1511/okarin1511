@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Aseem</h1>
 
-<p align="center">CTO at ChatDaddy. I build tools for a world where AI agents write most of the code.</p>
+<p align="center">Building at ChatDaddy. I build tools for a world where AI agents write most of the code.</p>
 
 ### Building now
 
