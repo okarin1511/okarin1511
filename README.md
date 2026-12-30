@@ -7,6 +7,7 @@
 | | |
 |---|---|
 | ⚡ **[Flint](https://github.com/okarin1511/flintlang)** | Your Python, at native speed, with zero code changes and the same answers. `pip install nx-flint` makes NetworkX up to 52x faster with bit-identical results. **[Good first issues are open.](https://github.com/okarin1511/flintlang/issues?q=is%3Aopen+label%3A%22good+first+issue%22)** |
+| 🎙️ **[latch](https://github.com/okarin1511/latch)** | A deterministic command layer for voice agents on macOS: what you say runs a known action, and you can watch it decide. Built with Flint. |
 | 📄 **[nosrc](https://github.com/okarin1511/nosrc)** | Your app is its spec: describe it in `app.md`, and an agent builds it until every behaviour passes in a real browser. `npx nosrc` |
 
 ### Also
