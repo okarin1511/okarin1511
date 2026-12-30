@@ -14,6 +14,6 @@
 - 🎬 **[cutline](https://github.com/okarin1511/cutline)**: version control for video edits. Branch, diff, merge and approve Final Cut Pro timelines.
 - 🐦 **[tweetbar](https://github.com/okarin1511/tweetbar)**: post to X from anywhere on your Mac with one hotkey.
 
-I also contribute to open source: Effect, Hono, Flagger, OpenFGA and others.
+I also contribute to open source, including Effect.
 
 Want to help? Pick an issue on Flint or nosrc. I review every PR myself.
